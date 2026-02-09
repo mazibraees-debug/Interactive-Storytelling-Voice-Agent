@@ -1,0 +1,132 @@
+{
+  "story_1": {
+    "start": {
+      "text": "You are in a dark forest. Two paths lie ahead: left is foggy, right has strange lights. Which way do you go?",
+      "choices": {
+        "left": "fog_path",
+        "right": "light_path"
+      }
+    },
+    "fog_path": {
+      "text": "You walk into the fog and find a hidden treasure chest. Open it or keep walking?",
+      "choices": {
+        "open": "treasure_opened",
+        "keep walking": "lost_in_fog"
+      }
+    },
+    "light_path": {
+      "text": "You follow the lights and find a mysterious cottage. Enter or keep walking?",
+      "choices": {
+        "enter": "cottage_inside",
+        "keep walking": "meet_wolf"
+      }
+    },
+    "treasure_opened": {
+      "text": "You found gold! You are rich. The end.",
+      "choices": {}
+    },
+    "lost_in_fog": {
+      "text": "You got lost in the fog. The end.",
+      "choices": {}
+    },
+    "cottage_inside": {
+      "text": "Inside the cottage, you meet a wizard who offers you a magical sword. Take it or decline?",
+      "choices": {
+        "take": "hero_with_sword",
+        "decline": "hero_no_sword"
+      }
+    },
+    "meet_wolf": {
+      "text": "A wolf appears and chases you away. The end.",
+      "choices": {}
+    },
+    "hero_with_sword": {
+      "text": "You become a hero with a magical sword. The end.",
+      "choices": {}
+    },
+    "hero_no_sword": {
+      "text": "You continue your journey empty-handed. The end.",
+      "choices": {}
+    }
+  },
+
+  "story_2": {
+    "start": {
+      "text": "You find yourself at the entrance of an ancient cave. Enter or walk away?",
+      "choices": {
+        "enter": "cave_inside",
+        "walk away": "forest_edge"
+      }
+    },
+    "cave_inside": {
+      "text": "Inside the cave, you see glowing crystals. Take one or leave it?",
+      "choices": {
+        "take": "crystal_power",
+        "leave": "exit_cave"
+      }
+    },
+    "forest_edge": {
+      "text": "You walk along the forest edge and meet a wandering merchant. Talk or ignore?",
+      "choices": {
+        "talk": "merchant_help",
+        "ignore": "lost_in_forest"
+      }
+    },
+    "crystal_power": {
+      "text": "The crystal grants you magical powers! The end.",
+      "choices": {}
+    },
+    "exit_cave": {
+      "text": "You leave the cave safely but empty-handed. The end.",
+      "choices": {}
+    },
+    "merchant_help": {
+      "text": "The merchant gives you a magical map. The end.",
+      "choices": {}
+    },
+    "lost_in_forest": {
+      "text": "You get lost in the forest. The end.",
+      "choices": {}
+    }
+  },
+
+  "story_3": {
+    "start": {
+      "text": "You arrive at a mysterious island. Explore the beach or the jungle?",
+      "choices": {
+        "beach": "find_shipwreck",
+        "jungle": "meet_tiger"
+      }
+    },
+    "find_shipwreck": {
+      "text": "You discover a shipwreck with a locked chest. Open or leave?",
+      "choices": {
+        "open": "treasure_found",
+        "leave": "empty_beach"
+      }
+    },
+    "meet_tiger": {
+      "text": "A tiger appears in the jungle. Fight or flee?",
+      "choices": {
+        "fight": "tiger_defeated",
+        "flee": "escape_jungle"
+      }
+    },
+    "treasure_found": {
+      "text": "You found hidden treasure! The end.",
+      "choices": {}
+    },
+    "empty_beach": {
+      "text": "Nothing of interest on the beach. The end.",
+      "choices": {}
+    },
+    "tiger_defeated": {
+      "text": "You bravely defeat the tiger and find a golden idol. The end.",
+      "choices": {}
+    },
+    "escape_jungle": {
+      "text": "You escape safely but empty-handed. The end.",
+      "choices": {}
+    }
+  }
+}
